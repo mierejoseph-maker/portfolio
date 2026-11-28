@@ -144,6 +144,7 @@ label:focus-within {
   }
 }
 
+#darkmode,
 #navtoggle {
   position: absolute;
   width: 1px;
@@ -222,6 +223,11 @@ nav.links a:focus-visible::after {
   color: var(--fg-dim);
   -webkit-user-select: none;
   user-select: none;
+}
+#darkmode:focus-visible + .dm-label {
+  outline: 3px solid var(--mint);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 .dm-switch {
   width: 38px;
